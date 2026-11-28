@@ -66,5 +66,17 @@
 - 💬 **تواصل عبر واتساب:** [اضغط هنا للمراسلة](https://wa.me/966546331988)
 - 📱 **حسابات التواصل الاجتماعي:** [فيسبوك](https://www.facebook.com/topcleanershafr/) · [يوتيوب](https://www.youtube.com/@%D8%AA%D9%88%D8%A8%D9%83%D9%84%D9%8A%D9%86%D8%B1%D8%B2/)
 
+## أدلة وخدمات ذات صلة
+
+- [خدمات الصيانة المنزلية والتجارية حفر الباطن](services-repair-mnzlyh-tjaryh-hafar-albatin)
+- [شركة توب كلينرز حفر الباطن](twb-klynrz-hafar-albatin)
+- [شركة صيانة مكيفات في حفر الباطن](ac-repair-hafar-albatin)
+- [فني تكييف وتبريد حفر الباطن](technician-ac-wtbryd-hafar-albatin)
+- [تعبئة فريون مكيفات حفر الباطن](tabyh-frywn-ac-hafar-albatin)
+- [تصليح ثلاجات في حفر الباطن](repair-thlajat-hafar-albatin)
+- [صيانة ثلاجات عرض ومحلات حفر الباطن](repair-thlajat-ard-wmhlat-hafar-albatin)
+- [تعبئة فريون ثلاجات حفر الباطن](tabyh-frywn-thlajat-hafar-albatin)
+
+
 ---
 [🏠 العودة إلى الفهرس الرئيسي للموسوعة](Home)
