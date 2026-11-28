@@ -55,6 +55,8 @@
 - 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/KSAdirectory/repair-cleaning-hafar-albatin/wiki/repair-cleaning-hafar-albatin](https://github-wiki-see.page/m/KSAdirectory/repair-cleaning-hafar-albatin/wiki/repair-cleaning-hafar-albatin)
 - 📱 **حسابات التواصل:** [فيسبوك](https://www.facebook.com/topcleanershafr/) · [يوتيوب](https://www.youtube.com/@%D8%AA%D9%88%D8%A8%D9%83%D9%84%D9%8A%D9%86%D8%B1%D8%B2/)
 
+- 🔎 **نسخة الموسوعة المفهرسة لمحركات البحث (Wiki Mirror):** [https://github-wiki-see.page/m/KSAdirectory/top-klynrz/wiki/repair-cleaning-hafar-albatin](https://github-wiki-see.page/m/KSAdirectory/top-klynrz/wiki/repair-cleaning-hafar-albatin)
+
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (توب كلينرز):** [https://top-cleaners.net/cities/hafar-al-batin/](https://top-cleaners.net/cities/hafar-al-batin/)
